@@ -1,0 +1,98 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title> Shopping cart</title> 
+</head> 
+<body bgcolor="lightpink">
+<header> 
+<center>  
+<img src="C:\wdsbca\vegetableshopimg.jpg" align="center" alt="header image" width="500" 
+height="300"> 
+</center> 
+<marquee behavior="alternate" scrollamount="10" direction="left"> 
+<font size="6" color="#ff9933" face="Arial"><b>Fresh Vegetables </b></font> 
+<font size="6" color="#000080" face="Arial"><b> - </b></font> 
+<font size="6" color="#138808" face="Arial"><b>From the farms to your Kitchen</b></font> 
+</marquee>   
+</header> 
+<center>  
+<table border="2" cellpadding="5" cellspacing="5"> 
+<tr> 
+<td><img src="C:\Users\DELL\Downloads\🍆🍆🍆.jpg" height="100" width="100"/></td> 
+<td>Eggplant:Purple 
+<br>Quantity: 500gms 
+<br>Price:₹70.00/Kg</td> 
+<td>₹35.00</td> 
+<td><input type="button" onclick="addToCart(35.00)" value="add to cart"></td>
+</tr>
+<td><img src="C:\Users\DELL\Downloads\download (7).jpg" height="100" width="100"/></td> 
+<td>Tomato:Hybrid 
+<br>Quantity: 1Kg 
+<br>Price:₹30.00/Kg</td> 
+<td>₹30.00</td> 
+<td><input type="button" onclick="addToCart(30.00)" value="add to cart"></td> 
+</tr> 
+<tr> 
+<td><img src="C:\Users\DELL\Downloads\stock tomato photography.jpg" height="100" width="100"/></td> 
+<td>Tomato:Local 
+<br>Quantity: 1Kg 
+<br>Price:₹40.00/Kg</td> 
+<td>₹40.00</td> 
+<td><input type="button" onclick="addToCart(40.00)" value="add to cart"></td> 
+</tr> 
+<tr> 
+<td><img src="C:\Users\DELL\Downloads\The Southern Staple_ Harvesting the Heat-Loving Okra.jpg" height="100" width="100"/></td> 
+<td>Okra:Bhindi 
+<br>Quantity: 500gms 
+<br>Price:₹90.00/Kg</td> 
+<td>₹45.00</td> 
+<td><input type="button" onclick="addToCart(45.00)" value="add to cart"></td> 
+</tr> 
+<tr> 
+<td><img src="C:\Users\DELL\Downloads\Green Chili Magic.jpg" height="100" width="100"/></td> 
+<td>Chillies:Green 
+<br>Quantity: 250gms 
+<br>Price:₹100.00/Kg</td> 
+<td>₹25.00</td> 
+<td><input type="button" onclick="addToCart(25.00)" value="add to cart"></td> 
+</tr> 
+<tr> 
+<td><img src="C:\Users\DELL\Downloads\Cool as a Cucumber 🥒 Summer Wellness Guide.jpg" height="100" width="100"/></td>
+<td>Cucumber:Indian 
+<br>Quantity: 500gms 
+<br>Price:₹80.00/Kg</td> 
+<td>₹40.00</td> 
+<td><input type="button" onclick="addToCart(40.00)" value="add to cart"></td> 
+</tr> 
+</center> 
+</table> 
+<button onclick="calculateTotal()" id="submitBtn">Submit</button> 
+<script> 
+let totalAmount = 0; 
+function addToCart(price) { 
+alert("Item Added to cart"); 
+totalAmount += price; 
+} 
+function calculateTotal() { 
+alert('Total Amount: ₹' + totalAmount);
+} 
+</script> 
+<div style="text-align:center; margin-top:40px; margin-bottom:40px;">
+    <a href="index.html"
+       style="
+       display:inline-block;
+       padding:15px 30px;
+       background:linear-gradient(to right,#9333ea,#3b82f6);
+       color:white;
+       text-decoration:none;
+       border-radius:40px;
+       font-size:18px;
+       ">
+       ← Go Back Home
+    </a>
+</div>
+</a>
+
+</center>
+</body> 
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <title>Indian Cricket Legends</title>
+    <h1 align=center><font color="blue">Indian Cricket Superstars</font></h1>
+    <p align="Center">Celebrating the heroes of the "Men in Blue"</p>
+    <hr style="width:100%; height:2px; border:solid orange;">
+    <marquee bgcolor="#0038a8" height="40" direction="left" scrollamount="10">
+        <font color="white"size="5" face="verdana">
+            &nbsp;&nbsp;Breaking News:India wins the 2026 T20 World Cup!&nbsp;|&nbsp; Bumrah takes a Hat-Trick!
+        </font>
+    </marquee>
+    <body>
+        <h2 align="center"><font color="blue">VIRAT KOHLI</font></h2>
+        <p align="center">
+        <img src="C:\Users\DELL\Downloads\VIRAT KOHLI 4K WALLPAPERS AND DP FOR BOYS AND GIRLS - SUPER HIGH QUALITY.jpg" width="200">
+        </p>
+        <h3 align="Center">"The King Of Cricket"</h3>
+        <p align="Center">VIRAT KOHLI is world-renowned for his Passion,Fitness,and ability to chase down targets.he is one of the greatest batsmen to ever play the game,holding numerous world records.</p>
+        <hr style="width:50%;">
+
+        <h2 align="center"><font color="blue">MS DHONI</font></h2>
+        <p align="center">
+        <img src="C:\Users\DELL\Downloads\MS DHONI vector art.jpg" width="200">    
+        </p>
+        <h3 align="Center">"The Captain Cool"</h3>
+        <p align="Center">Under Ms Dhoni's leadership,India won the 2007 T20 World Cup,2011 ODI World Cup,and 2013 champions Trophy.He is famously known for his "Helicopter Shot"and lightning-fast stumping.</p>
+        <hr style="width:50%;">
+
+        <h2 align="center"><font color="blue">ROHIT SHARMA</font></h2>
+        <p align="center">
+        <img src="C:\Users\DELL\Downloads\ROHIT SHARMA VECTOR ART.jpg" width="200">        
+        </p>
+        <h3 align="Center">"The Hitman"</h3>
+        <p align="Center">Rohit Sharma is the only player to score three double-centuries in One day Internationals.his elegant batting style and captaincy led india to global success in 2024. </p>
+       
+       
+        <hr style="width:50%;"
+    </body>
+    </html>
